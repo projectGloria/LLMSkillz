@@ -1,0 +1,6 @@
+id = "LLMSkillz"
+name = "LLMSkillz"
+version = "1.1.0"
+main_exe = "LLMSkillz.exe"
+icon = "LLMSkillz.ico"
+description = "Desktop manager for editing, organizing, and syncing custom LLM skills"
